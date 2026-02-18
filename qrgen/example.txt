@@ -1,0 +1,11 @@
+BCD
+002
+1
+SCT
+
+Vorname Nachname
+DE89370400440532013000
+EUR123.45
+
+
+Rn: 1001
